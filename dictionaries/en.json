@@ -1254,12 +1254,7 @@
   },
   {
     "word": "remediate",
-    "definition": "provide a remedy for; redress or make right",
-    "pronunciation": "/rəˈmēdēˌāt/",
-    "reference_url": "https://en.wiktionary.org/wiki/remediate",
-    "examples": [
-      "The school developed a program to remediate learning difficulties."
-    ]
+    "definition": "TODO"
   },
   {
     "word": "wrath",
@@ -1510,21 +1505,11 @@
   },
   {
     "word": "strenuous",
-    "definition": "requiring or using great exertion",
-    "pronunciation": "/ˈstrenyəwəs/",
-    "reference_url": "https://en.wiktionary.org/wiki/strenuous",
-    "examples": [
-      "Doctors advised him to avoid strenuous exercise for two weeks after surgery."
-    ]
+    "definition": "TODO"
   },
   {
     "word": "scintillating",
-    "definition": "sparkling or shining brightly; brilliantly and excitingly clever or skillful",
-    "pronunciation": "/ˈsin(t)lˌādiNG/",
-    "reference_url": "https://en.wiktionary.org/wiki/scintillating",
-    "examples": [
-      "The author entertained the audience with her scintillating wit."
-    ]
+    "definition": "TODO"
   },
   {
     "word": "scintillate",
@@ -1848,6 +1833,159 @@
     "reference_url": "https://en.wiktionary.org/wiki/virtuous",
     "examples": [
       "She was widely respected in the community for leading a generous and virtuous life."
+    ]
+  },
+  {
+    "word": "gnarly",
+    "definition": "rough, twisted, or otherwise unpleasant; informal slang also meaning difficult, dangerous, or impressive",
+    "pronunciation": "ˈnɑɹli",
+    "reference_url": "https://en.wikipedia.org/wiki/Gnarly",
+    "examples": [
+      "The trail was gnarly after the storm."
+    ]
+  },
+  {
+    "word": "facsimile",
+    "definition": "an exact copy or reproduction of something",
+    "pronunciation": "fækˈsɪməli",
+    "reference_url": "https://en.wikipedia.org/wiki/Facsimile",
+    "examples": [
+      "The archive displayed a facsimile of the old manuscript."
+    ]
+  },
+  {
+    "word": "airtight",
+    "definition": "sealed so that air cannot enter or escape; also, completely convincing or secure",
+    "pronunciation": "ˈɛɹˌtaɪt",
+    "reference_url": "https://en.wikipedia.org/wiki/Airtight",
+    "examples": [
+      "Store the flour in an airtight container."
+    ]
+  },
+  {
+    "word": "pernicious",
+    "definition": "having a harmful or destructive effect, often one that is gradual or difficult to notice",
+    "pronunciation": "pɚˈnɪʃəs",
+    "reference_url": "https://en.wikipedia.org/wiki/Pernicious",
+    "examples": [
+      "The rumor had a pernicious effect on the team's trust."
+    ]
+  },
+  {
+    "word": "stagnation",
+    "definition": "a state of little or no movement, growth, or development",
+    "pronunciation": "stæɡˈneɪʃən",
+    "reference_url": "https://en.wikipedia.org/wiki/Stagnation",
+    "examples": [
+      "Years of stagnation left the project behind its competitors."
+    ]
+  },
+  {
+    "word": "hiccup",
+    "definition": "a short, involuntary spasm of the diaphragm that makes a person produce a small sound; also, a minor temporary problem",
+    "pronunciation": "ˈhɪkʌp",
+    "reference_url": "https://en.wikipedia.org/wiki/Hiccup",
+    "examples": [
+      "A brief power hiccup delayed the presentation."
+    ]
+  },
+  {
+    "word": "insulation",
+    "definition": "material or a process that reduces the transfer of heat, sound, or electricity",
+    "pronunciation": "ˌɪnsəˈleɪʃən",
+    "reference_url": "https://en.wikipedia.org/wiki/Insulation",
+    "examples": [
+      "The attic needs better insulation to keep the house warm."
+    ]
+  },
+  {
+    "word": "elated",
+    "definition": "extremely happy and excited",
+    "pronunciation": "ɪˈleɪtɪd",
+    "reference_url": "https://en.wikipedia.org/wiki/Elation",
+    "examples": [
+      "She was elated when she heard the good news."
+    ]
+  },
+  {
+    "word": "snooty",
+    "definition": "acting as though one is superior to others; snobbish",
+    "pronunciation": "ˈsnuti",
+    "reference_url": "https://en.wikipedia.org/wiki/Snob",
+    "examples": [
+      "The restaurant's snooty staff made the guests uncomfortable."
+    ]
+  },
+  {
+    "word": "flaky",
+    "definition": "made of or coming off in small, thin pieces; informal slang also meaning unreliable",
+    "pronunciation": "ˈfleɪki",
+    "reference_url": "https://en.wikipedia.org/wiki/Flake",
+    "examples": [
+      "The pastry was light and flaky."
+    ]
+  },
+  {
+    "word": "brittle",
+    "definition": "hard but easily broken or cracked",
+    "pronunciation": "ˈbɹɪtəl",
+    "reference_url": "https://en.wikipedia.org/wiki/Brittleness",
+    "examples": [
+      "The brittle twig snapped in her hand."
+    ]
+  },
+  {
+    "word": "tenfold",
+    "definition": "ten times as much or as many",
+    "pronunciation": "ˈtɛnˌfoʊld",
+    "reference_url": "https://en.wikipedia.org/wiki/Multiplication",
+    "examples": [
+      "The number of visitors increased tenfold."
+    ]
+  },
+  {
+    "word": "indulgent",
+    "definition": "allowing oneself or others to have or do what is desired, often more than is advisable",
+    "pronunciation": "ɪnˈdʌldʒənt",
+    "reference_url": "https://en.wikipedia.org/wiki/Indulgence",
+    "examples": [
+      "His grandparents were indulgent and rarely said no to him."
+    ]
+  },
+  {
+    "word": "caress",
+    "definition": "to touch or stroke gently and affectionately; a gentle, affectionate touch",
+    "pronunciation": "kəˈɹɛs",
+    "reference_url": "https://en.wikipedia.org/wiki/Caress",
+    "examples": [
+      "She gave the cat a gentle caress."
+    ]
+  },
+  {
+    "word": "linger",
+    "definition": "to stay somewhere longer than expected or to continue for longer than usual",
+    "pronunciation": "ˈlɪŋɡɚ",
+    "reference_url": "https://en.wikipedia.org/wiki/Linger",
+    "examples": [
+      "The scent of coffee lingered in the room."
+    ]
+  },
+  {
+    "word": "fixation",
+    "definition": "an unusually strong or persistent focus on someone or something",
+    "pronunciation": "fɪkˈseɪʃən",
+    "reference_url": "https://en.wikipedia.org/wiki/Fixation",
+    "examples": [
+      "His fixation on tiny details slowed the work."
+    ]
+  },
+  {
+    "word": "conducive",
+    "definition": "making a particular result or condition more likely",
+    "pronunciation": "kənˈdusɪv",
+    "reference_url": "https://en.wikipedia.org/wiki/Conducive",
+    "examples": [
+      "A quiet room is conducive to concentration."
     ]
   }
 ]
